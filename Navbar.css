@@ -1,0 +1,60 @@
+.navbar {
+  height: 64px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* LEFT */
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 42px;
+}
+
+/* CENTER */
+.navbar-center {
+  padding: 6px 18px;
+  border: 1.5px solid #4a7dff;
+  border-radius: 22px;
+  color: #1e5bff;
+  font-weight: 500;
+  font-size: 14px;
+  background: #f4f8ff;
+}
+
+/* RIGHT */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 👇 THIS IS THE MAIN FIX */
+.user-info {
+  display: flex;
+  flex-direction: column;   /* 👈 yahi change */
+  text-align: right;
+  line-height: 1.2;
+}
+
+.user-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.user-role {
+  font-size: 12px;
+  color: #777;
+}
+
+.dropdown {
+  font-size: 14px;
+  cursor: pointer;
+}

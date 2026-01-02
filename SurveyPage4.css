@@ -1,0 +1,60 @@
+/* ================= PAGE WRAPPER ================= */
+.survey-page-4 {
+  padding: 20px 0 40px;
+}
+
+/* ================= CONTAINER ================= */
+.survey-page-4 .survey-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  margin-top: -160px;
+}
+
+/* ================= GRID ================= */
+.survey-page-4 .survey-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* ================= LEFT CARD ================= */
+.survey-page-4 .survey-form-card {
+  background: #ffffff;
+  border-radius: 12px;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.survey-page-4 .thankyou-text {
+  font-size: 36px;
+  font-weight: 600;
+  color: #2f64c5;
+}
+
+/* ================= RIGHT CARD ================= */
+.survey-page-4 .progress-card-wrapper {
+  width: 100%;
+}
+
+.survey-page-4 .final-message {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #eef5c4;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+  
+  
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .survey-page-4 .survey-content {
+    grid-template-columns: 1fr;
+  }
+}

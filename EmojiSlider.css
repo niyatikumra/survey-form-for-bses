@@ -1,0 +1,103 @@
+/* Wrapper */
+.emoji-slider-wrapper {
+  margin-bottom: 28px;
+  margin-left: 30px;
+}
+
+/* Question text */
+.question-text {
+  font-size: 15px;
+  font-weight: 500;
+  color: #222;
+  margin-bottom: 10px;
+  margin-left: 0;
+}
+
+.question-number {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+/* Invisible box (layout only, no border) */
+.rating-box {
+  width: 260px;     /* kam / zyada kar sakti ho */
+  padding: 6px;
+}
+
+/* Emoji row */
+.emoji-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+/* Emoji default — ALWAYS DARK */
+.emoji {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+/* Selected emoji → POP ONLY */
+.emoji.active {
+  transform: scale(1.25);
+}
+
+/* ================= SLIDER ================= */
+.slider-row input[type="range"] {
+  width: 100%;
+  height: 8px;
+  border-radius: 6px;
+  appearance: none;
+  outline: none;
+  cursor: pointer;
+
+  /* 🔥 STEP COLORS WITH CLEAR SEPARATION */
+  background: linear-gradient(
+    to right,
+    #e53935 0%,
+    #e53935 20%,
+
+    #fb8c00 20%,
+    #fb8c00 40%,
+
+    #fdd835 40%,
+    #fdd835 60%,
+
+    #64b5f6 60%,
+    #64b5f6 80%,
+
+    #43a047 80%,
+    #43a047 100%
+  );
+}
+
+
+/* Slider thumb */
+.slider-row input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #bdbdbd;
+  cursor: pointer;
+  margin-top: -5px;
+}
+
+.slider-row input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #bdbdbd;
+  cursor: pointer;
+}
+
+/* Divider */
+.question-divider {
+  width: 100%;
+  height: 1px;
+  background: #e0e0e0;
+  margin: 20px 0;
+}

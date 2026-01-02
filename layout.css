@@ -1,0 +1,45 @@
+/* ---------- ROOT ---------- */
+/* ---------- ROOT LAYOUT ---------- */
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;   /* ⚪ base white */
+}
+
+/* ---------- BLUE HEADER BOX ---------- */
+.blue-header {
+  height: 200px;                 /* 🔵 fixed height */
+  background: #eaf2ff;
+  padding-top: 24px;
+}
+
+/* ---------- PAGE HEADING ---------- */
+.page-heading {
+  margin: 0;
+  margin-left: 32px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* ---------- MAIN CONTENT AREA ---------- */
+.app-content {
+  flex: 1;                       /* 🔥 footer pushed down */
+  background: #ffffff;           /* ⚪ IMPORTANT */
+}
+
+/* ---------- WHITE CARD WRAPPER ---------- */
+.page-content {
+  max-width: 1200px;
+  margin: -120px auto 0;         /* 🔥 overlap blue */
+  padding: 0 32px 40px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: #e6e6e6;
+  padding: 10px 32px;
+  font-size: 13px;
+  color: #555;
+}
